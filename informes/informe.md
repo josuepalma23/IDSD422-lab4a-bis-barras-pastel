@@ -2,6 +2,8 @@
 
 **Nombre:** Josue Palma Zambrano **Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** 10/12/2026
 
+**Link del fork:** https://github.com/josuepalma23/IDSD422-lab4a-bis-barras-pastel
+
 ## Resumen ejecutivo
 
 Se compararon dos formas diferentes de comparar una variable categórica, dias de venta registrados y volumen de ventas registrados en dólares en un intervalo de 8 semanas estudiando 5 sucursales.
