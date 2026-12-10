@@ -7,10 +7,12 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 from matplotlib.ticker import FuncFormatter
+from pathlib import Path
 
 AZUL, ORO = "#205080", "#8a6d1f"
 SALIDA = Path("figuras")
 SALIDA.mkdir(exist_ok=True)
+RAIZ = Path(__file__).resolve().parent.parent
 
 
 def guardar(fig, nombre):
@@ -28,7 +30,7 @@ def main():
     # TODO 1: carga data/ventas_diarias.csv en `ventas`
     #         Pista: pd.read_csv("data/ventas_diarias.csv")
     # ------------------------------------------------------------------
-    ventas = pd.read_csv("data/ventas_diarias.csv")
+    ventas = pd.read_csv(RAIZ / "data" / "ventas_diarias.csv")
 
     # ------------------------------------------------------------------
     # TODO 2: tablas de frecuencia (absoluta y relativa) por región y sucursal
